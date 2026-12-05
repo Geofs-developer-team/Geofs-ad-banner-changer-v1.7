@@ -97,14 +97,14 @@ function changeBanner() {
 setInterval(changeBanner, 5000);
 
 // ===============================
-// GeoFS Ad Banner Changer v1.0
+// GeoFS Ad Banner Changer v1.7
 // ===============================
 
 // --- YOUR ROTATING BANNERS ---
 const banners = [
-  "✈️ Fly Hong Kong — HKG → LHR",
-  "🛫 Fly Pakistan — ISB → DXB",
-  "🛬 Air odysha - LHR → IGI"
+   British Airlines — HKG → LHR ,
+   Turkish Airlines  — ISB → DXB ,
+   Air India - LHR → IGI
 ];
 
 let index = 0;
