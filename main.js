@@ -3,7 +3,7 @@ if (window.__geofsBannerRunning) return;
 window.__geofsBannerRunning = true;
 
 // ===============================
-// GeoFS Ad Banner Changer v1.2
+// GeoFS Ad Banner Changer v1.7
 // ===============================
 
 // Rotation speed
@@ -11,13 +11,13 @@ const ROTATION_TIME = 5000;
 
 // Rotating banners
 const banners = [
-  "✈️ your custom airline — HKG → LHR",
-  "🛫 your custom airline — ISB → DXB",
-  "🛬 your custom airline — LHR → IGI"
+  Cathay Pacific — HKG → LHR ,
+  Emirates — ISB → DXB ,
+  Briish Airlines — LHR → IGI
 ];
 
 // Theme classes corresponding to banners
-const bannerThemes = ["fly-hk", "fly-pk", "air-odisha"];
+const bannerThemes = ["CPA", "UAE", "BAW"];
 
 let index = 0;
 
